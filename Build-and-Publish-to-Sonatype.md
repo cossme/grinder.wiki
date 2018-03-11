@@ -19,7 +19,7 @@ Maven release plugin
 
 ## Cutting a release
 
-To cut a release, issue [mvn clean release:prepare](http://maven.apache.org/plugins/maven-release-plugin/examples/prepare-release.html=. Say your project is at version 0.1-SNAPSHOT. Preparing a release will remove the -SNAPSHOT suffix, commit and tag the code on github, then update the project version to 0.2-SNAPSHOT.
+To cut a release, issue [mvn clean release:prepare](http://maven.apache.org/plugins/maven-release-plugin/examples/prepare-release.html). Say your project is at version 0.1-SNAPSHOT. Preparing a release will remove the -SNAPSHOT suffix, commit and tag the code on github, then update the project version to 0.2-SNAPSHOT.
 
 If you need to undo the release, [revert the changes](http://stackoverflow.com/a/6866485/150884) with git reset --hard HEAD~2, [delete the tag](http://nathanhoad.net/how-to-delete-a-remote-git-tag) with git tag -d redis-launcher-0.1 followed by git push origin :refs/tags/redis-launcher-0.1 then push back your local snaphost with git push origin -f
 
