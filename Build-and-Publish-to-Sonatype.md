@@ -5,7 +5,7 @@ Unless your project is hosted by an approved foundation such as Apache or Codeha
 ## Getti ng set up
 
 1. Add source code management information to your POM: [Maven source code management information](https://gist.github.com/2604177#file_pom.xml)
-1. Create a GPG key pair and publish the public key. See the [Sonatype documentation](https://docs.sonatype.org/display/Repository/How+To+Generate+PGP+Signatures+With+Maven) for instructions.
+1. Create a GPG key pair and publish the public key. See the [Sonatype documentation](https://blog.sonatype.com/2010/01/how-to-generate-pgp-signatures-with-maven/) for instructions.
 1. Check that your project POM meets the [requirements for syncing](https://docs.sonatype.org/display/Repository/Central+Sync+Requirements)
 1. Create a [Sonatype JIRA account](https://issues.sonatype.org/) and raise a ticket to get your Nexus repository set up
 1. Using Maven to release to Sonatype Nexus repository
